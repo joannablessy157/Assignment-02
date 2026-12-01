@@ -17,7 +17,7 @@ A responsive landing page for Sippline, created as part of Assignment 02.
 - CSS clip-path
 
 ## GitHub Repository
-[View Source Code](https://github.com/joannablessy157)
+[View Source Code](https://github.com/joannablessy157/Assignment-02)
 
 ## Live Demo
 [Visit Sippline Website](https://joannablessy157.github.io/Assignment-02)
