@@ -20,4 +20,4 @@ A responsive landing page for Sippline, created as part of Assignment 02.
 [View Source Code](https://github.com/joannablessy157)
 
 ## Live Demo
-[Visit Sippline Website](YOUR-GITHUB-PAGES-LINK)
+[Visit Sippline Website](https://joannablessy157.github.io/Assignment-02)
